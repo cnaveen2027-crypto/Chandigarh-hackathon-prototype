@@ -1,0 +1,6 @@
+{
+  "name": "CryptoFlow Intelligence",
+  "description": "AI-Powered Crypto Flow & Fraud Analytics Platform for Law Enforcement and Compliance Investigations (Chandigarh Police Hackathon 2026)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
